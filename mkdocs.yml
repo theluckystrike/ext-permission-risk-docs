@@ -1,0 +1,57 @@
+site_name: ext-permission-risk
+site_description: Map Chrome / Manifest V3 extension permission strings (activeTab, tabs, cookies, <all_urls>) to a risk level (low/med/high) with a short explanation. Pure, dependency-free Rust. Powers the zovo.one extension scanner.
+site_url: https://theluckystrike.github.io/ext-permission-risk-docs/
+repo_url: https://github.com/theluckystrike/ext-permission-risk
+repo_name: theluckystrike/ext-permission-risk
+edit_uri: edit/main/docs/
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Overview: index.md
+  - API Reference: api.md
+  - Risk Table: risk-table.md
+  - Examples: examples.md
+
+extra:
+  # Canonical site / sponsor. Rendered as a dofollow link in the generated
+  # HTML (footer + nav). This link is the point of the docs channel.
+  zovo: https://zovo.one/
